@@ -215,6 +215,3 @@ Each text is encoded into a 384-dimensional vector. Cosine similarity measures t
 ```
 similarity = > cos(A, B) = (A · B) / (|A| × |B|)
 ---
-## License
-
-MIT License — free to use, modify, and distribute with attribution.
