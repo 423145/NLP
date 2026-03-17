@@ -1,0 +1,10 @@
+sentence-transformers
+transformers
+scikit-learn
+numpy
+pandas
+streamlit
+torch
+matplotlib
+seaborn
+PyPDF2

@@ -1,0 +1,14 @@
+[Data Scientist]
+We are looking for a Data Scientist with strong skills in Python, machine learning, statistical modeling, data analysis, and data visualization. The candidate should have experience with pandas, NumPy, scikit-learn, TensorFlow or PyTorch, and SQL. Knowledge of A/B testing, feature engineering, and model deployment is a plus.
+
+[Web Developer]
+We are hiring a Web Developer proficient in HTML, CSS, JavaScript, React, Node.js, and RESTful APIs. The candidate should have experience building responsive web applications, working with databases like MongoDB or PostgreSQL, and deploying applications to cloud platforms such as AWS or Heroku. Knowledge of TypeScript and CI/CD pipelines is preferred.
+
+[NLP Engineer]
+We are seeking an NLP Engineer with deep expertise in natural language processing, transformer models, BERT, GPT, text classification, named entity recognition, and sentiment analysis. The candidate should be skilled in HuggingFace Transformers, spaCy, and Python. Experience with fine-tuning large language models and working with semantic search systems is required.
+
+[Machine Learning Engineer]
+We are looking for a Machine Learning Engineer with experience in designing, building, and deploying ML pipelines. The ideal candidate has strong knowledge of deep learning frameworks (TensorFlow, PyTorch), MLOps tools (MLflow, DVC), model optimization, and cloud-based ML deployment on AWS SageMaker or GCP Vertex AI. Strong Python programming skills are required.
+
+[Cloud Engineer]
+We are hiring a Cloud Engineer with expertise in AWS, Azure, or GCP services including EC2, S3, Lambda, Kubernetes, Docker, Terraform, and CI/CD pipelines. The candidate should have experience in infrastructure as code, cloud security, networking, and building highly available, scalable distributed systems.
