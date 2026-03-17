@@ -215,3 +215,8 @@ Each text is encoded into a 384-dimensional vector. Cosine similarity measures t
 ```
 similarity = > cos(A, B) = (A · B) / (|A| × |B|)
 ---
+Since embeddings are L2-normalised, this simplifies to a dot product:
+---
+similarity(A, B) = A · B
+---
+
